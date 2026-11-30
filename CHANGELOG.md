@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.16.0] - 2026-11-30
+
+- **Resizable panes:** drag the gap between panels to make them wider or narrower; the app remembers the sizes. (Suite kit 0.16.0.)
+
 ## [0.15.2] - 2026-11-18
 
 - **People can be assigned to summary tasks** (a task with tasks under it, like a whole project or phase): their tick boxes in the task editor were greyed out.
