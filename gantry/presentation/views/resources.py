@@ -143,11 +143,9 @@ class ResourcesPage(Page):
         right.body.addLayout(away_row)
         self.right = right
 
-        split = QSplitter(Qt.Horizontal)
-        split.setChildrenCollapsible(False)
-        split.addWidget(left)
-        split.addWidget(right)
-        split.setSizes([320, 760])
+        from quezka_ui.widgets import Split
+        split = Split("gantry-resources")  # sizes remembered
+        split.add(left, size=320).add(right, 1)
         self.root.addWidget(scrolling(split), 1)
 
     def refresh(self):
