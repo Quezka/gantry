@@ -270,4 +270,5 @@ MESSAGES = {
     'See-through windows': 'Finestre trasparenti',
     'The desktop shows through, blurred. Takes effect the next time the app starts.': "Si vede il desktop dietro, sfocato. Vale dal prossimo avvio dell'app.",
     'On GNOME this needs the Blur my Shell extension.': "Su GNOME serve l'estensione Blur my Shell.",
+    'Gantt charts that open and save GanttProject files': 'Diagrammi di Gantt che aprono e salvano i file di GanttProject',
 }
