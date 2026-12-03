@@ -2,7 +2,9 @@
 
 Gantt charts that open and save [GanttProject](https://www.ganttproject.biz/) (`.gan`) files,
 in the look and feel of [Quire](https://github.com/Quezka/quire). Made for the students of
-I.T.S. "E. Alessandrini", Montesilvano.
+I.T.S. "E. Alessandrini", Montesilvano. Since 0.17 the app is written in Rust in
+[suite-rs](https://github.com/Quezka/suite-rs) (`crates/gantry`); this repository holds its packaging and releases, and the
+Python version (frozen at 0.16) in `gantry/`.
 
 - **Compatible.** Opens and saves `.gan` files. What Gantry doesn't use is kept as it was, so you
   can move a project back and forth between the two. The dates it works out match GanttProject's.

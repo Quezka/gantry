@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.17.0] - 2026-12-04
+
+- **Gantry is now written in Rust.** Same projects, same files: `.gan` files open as they are and are written exactly as before, so GanttProject still opens them. Dates, the critical path, costs and workloads come out the same.
+- Everything is still there: the plan with its table and chart (drag bars to move them, stretch them, set progress or link them), the task editor, people and time off, the working week and days off, roles, and exports to PNG, SVG, PDF and CSV.
+- Updates now come through Quay.
+
 ## [0.16.1] - 2026-11-30
 
 - **Start-up screen:** a card in the app's colour with its icon, version and progress shows while it opens, like Quire's. (Suite kit 0.17.0.)
