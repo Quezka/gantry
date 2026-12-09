@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.17.1] - 2026-12-09
+
+- **One look everywhere:** buttons, dropdowns, list rows and toolbar buttons now look and respond the same in every suite app: a soft highlight under the pointer, a press effect, and a clear ring around whatever has the keyboard focus. Dropdowns open the suite's own menu instead of the plain one.
+
 ## [0.17.0] - 2026-12-04
 
 - **Gantry is now written in Rust.** Same projects, same files: `.gan` files open as they are and are written exactly as before, so GanttProject still opens them. Dates, the critical path, costs and workloads come out the same.

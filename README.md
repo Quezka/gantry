@@ -15,24 +15,19 @@ Python version (frozen at 0.16) in `gantry/`.
 - **Shareable.** Export the chart to PNG, SVG or PDF (with the school's name and emblem), or the
   table to CSV.
 
-## Run it
+## Run from source
 
-```
-python -m venv .venv && .venv/bin/pip install -e .
-.venv/bin/gantry            # or: .venv/bin/gantry project.gan   /   --demo
-```
+Gantry is written in Rust. The code lives in [suite-rs](https://github.com/Quezka/suite-rs) (`crates/gantry`), with the
+rest of the suite; this repository holds the release builds, which CI makes from the suite-rs commit in
+`suite-rs.ref`, and the frozen Python version in `gantry/`, kept only as the reference for file compatibility.
 
-Linux `.deb` and Windows installers are on the [releases page](https://github.com/Quezka/gantry/releases).
-
-## Develop
-
-```
-.venv/bin/pip install pytest && .venv/bin/python -m pytest -q
+```sh
+git clone https://github.com/Quezka/suite-rs && cd suite-rs
+cargo run --release -p gantry -- --demo
+cargo test -p gantry
 ```
 
-Clean Architecture: `gantry/domain` (pure Python: calendar, scheduling) → `gantry/application`
-(use cases, ports) → `gantry/infrastructure` (`.gan` files, settings, updates) and
-`gantry/presentation` (Qt), wired in `gantry/bootstrap.py`. `tests/test_architecture.py` enforces it.
-To check against the real thing, run the tests with `GANTRY_TEST_GP=1` and GanttProject installed.
+Releases (Linux `.deb`, Windows setup) are on the [releases page](https://github.com/Quezka/gantry/releases), or
+install and update Gantry with Quay.
 
 GPL-3.0-or-later.
